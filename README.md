@@ -69,6 +69,16 @@ request); fallback on usage-limit, revert on cooldown-expiry.
 The NVIDIA API key used to query the catalog is **not** committed here (and
 should never be). It lives in the omp config / keyring only.
 
+## Related repos
+
+- [**omp-windows**](https://github.com/toxicwind/omp-windows) — the live omp
+  configs (`config/omp/`) these catalogs feed; `docs/NIM-PROVIDER.md` has the
+  NVIDIA NIM provider setup.
+- [**diskaudit**](https://github.com/toxicwind/diskaudit) — the disk migration
+  + fresh-install toolkit (this data was gathered during that prep).
+- [**win11-clean-install-prep**](https://github.com/toxicwind/win11-clean-install-prep)
+  — the driver staging + NVIDIA 610.88 decision for the same reinstall.
+
 ## License
 
 MIT
